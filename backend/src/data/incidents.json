@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cb0a4bd3-dbed-4e93-99d2-748b32ed8ccf",
+    "title": "Oil spill near press",
+    "description": "Small oil spill observed near Press A",
+    "category": "SAFETY",
+    "severity": "MEDIUM",
+    "status": "RESOLVED",
+    "reportedAt": "2026-02-13T08:02:21.827Z"
+  },
+  {
+    "id": "43c3abfe-37b3-49cd-baa6-4b6cb48684eb",
+    "title": "Printer outage",
+    "description": "Shipping label printer is offline",
+    "category": "IT",
+    "severity": "LOW",
+    "status": "INVESTIGATING",
+    "reportedAt": "2026-02-13T08:02:21.827Z"
+  },
+  {
+    "id": "05281ec7-8758-455f-8d6b-8a6f4ed19f68",
+    "title": "Loose guard rail",
+    "description": "Guard rail at line entrance is loose",
+    "category": "SAFETY",
+    "severity": "HIGH",
+    "status": "OPEN",
+    "reportedAt": "2026-02-13T08:02:21.827Z"
+  },
+  {
+    "id": "5b97b86b-98a6-4b9d-bc2b-3e9ed68a1708",
+    "title": "Inventory scanner delay",
+    "description": "Handheld scanner latency causing delays",
+    "category": "IT",
+    "severity": "MEDIUM",
+    "status": "ARCHIVED",
+    "reportedAt": "2026-02-13T08:02:21.827Z"
+  }
+]
